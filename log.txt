@@ -1,23 +1,23 @@
-2026-12-22 02:31:05,920 - debug - URL Streams https://www.youtube.com/@MiSionCEM/live: {}
-2026-12-22 02:31:06,272 - debug - URL Streams https://www.youtube.com/@ElDestapeTV/live: {}
-2026-12-22 02:31:06,602 - debug - URL Streams https://www.youtube.com/@luzutv/live: {}
-2026-12-22 02:31:07,292 - debug - URL Streams https://www.youtube.com/@fmrockandpop959/live: {}
-2026-12-22 02:31:08,072 - debug - URL Streams https://www.youtube.com/@RadioConVos89.9/live: {}
-2026-12-22 02:31:08,818 - debug - URL Streams https://www.youtube.com/@UrbanaPlayFM/live: {}
-2026-12-22 02:31:09,134 - debug - URL Streams https://www.youtube.com/@MundoBocaTV1/live: {}
-2026-12-22 02:31:09,141 - error - URL Error No PluginError TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png: 
-2026-12-22 02:31:09,141 - error - URL Error TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png: No connection adapters were found for 'TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png'
-2026-12-22 02:31:09,451 - debug - URL Streams https://www.twitch.tv/tycsports: {}
-2026-12-22 02:31:09,556 - error - URL Error https://www.youtube.com/@RadioTU/live: Unable to open URL: https://www.youtube.com/@RadioTU/live (404 Client Error: Not Found for url: https://www.youtube.com/@RadioTU/live)
-2026-12-22 02:31:09,720 - debug - URL Streams https://www.twitch.tv/luquitarodriguez: {}
-2026-12-22 02:31:09,901 - debug - URL Streams https://www.twitch.tv/momoladinastia: {}
-2026-12-22 02:31:10,081 - debug - URL Streams https://www.twitch.tv/peliculas2_24hs: {}
-2026-12-22 02:31:10,250 - debug - URL Streams https://www.twitch.tv/ft10x02k: {}
-2026-12-22 02:31:10,313 - error - URL Error https://ythls.armelin.one/channel/UC6Qf8b2jcHHilkcr2wpQ9jA.m3u8: HTTPSConnectionPool(host='ythls.armelin.one', port=443): Max retries exceeded with url: /channel/UC6Qf8b2jcHHilkcr2wpQ9jA.m3u8 (Caused by NameResolutionError("HTTPSConnection(host='ythls.armelin.one', port=443): Failed to resolve 'ythls.armelin.one' ([Errno -5] No address associated with hostname)"))
-2026-12-22 02:31:10,414 - debug - URL Streams https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8: <Response [200]>
-2026-12-22 02:31:12,356 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
-2026-12-22 02:31:12,558 - debug - URL Streams https://www.twitch.tv/telefe: {}
-2026-12-22 02:31:43,012 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x7f53b23c4910>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
-2026-12-22 02:31:43,777 - debug - URL Streams https://www.youtube.com/@A24com/live: {}
-2026-12-22 02:31:44,087 - debug - URL Streams https://raw.githubusercontent.com/MachineSystems/archived_m3u8/main/america_hls.m3u8: <Response [200]>
-2026-12-22 02:31:44,689 - debug - URL Streams https://livetrx01.vodgc.net/live-01-07-ciudad.vodgc.net/tracks-v3a1/mono.m3u8: <Response [200]>
+2026-12-22 09:46:48,832 - debug - URL Streams https://www.youtube.com/@MiSionCEM/live: {}
+2026-12-22 09:46:49,404 - debug - URL Streams https://www.youtube.com/@ElDestapeTV/live: {}
+2026-12-22 09:46:49,640 - debug - URL Streams https://www.youtube.com/@luzutv/live: {}
+2026-12-22 09:46:50,184 - debug - URL Streams https://www.youtube.com/@fmrockandpop959/live: {}
+2026-12-22 09:46:50,915 - debug - URL Streams https://www.youtube.com/@RadioConVos89.9/live: {}
+2026-12-22 09:46:51,440 - debug - URL Streams https://www.youtube.com/@UrbanaPlayFM/live: {}
+2026-12-22 09:46:51,769 - debug - URL Streams https://www.youtube.com/@MundoBocaTV1/live: {}
+2026-12-22 09:46:51,774 - error - URL Error No PluginError TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png: 
+2026-12-22 09:46:51,775 - error - URL Error TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png: No connection adapters were found for 'TyC | Streaming | https://static-cdn.jtvnw.net/jtv_user_pictures/5461c6cb-baec-4477-bfde-186c44abbeec-profile_image-70x70.png'
+2026-12-22 09:46:52,295 - debug - URL Streams https://www.twitch.tv/tycsports: {}
+2026-12-22 09:46:52,410 - error - URL Error https://www.youtube.com/@RadioTU/live: Unable to open URL: https://www.youtube.com/@RadioTU/live (404 Client Error: Not Found for url: https://www.youtube.com/@RadioTU/live)
+2026-12-22 09:46:52,768 - debug - URL Streams https://www.twitch.tv/luquitarodriguez: {}
+2026-12-22 09:46:52,981 - debug - URL Streams https://www.twitch.tv/momoladinastia: {}
+2026-12-22 09:46:53,205 - debug - URL Streams https://www.twitch.tv/peliculas2_24hs: {}
+2026-12-22 09:46:53,569 - debug - URL Streams https://www.twitch.tv/ft10x02k: {}
+2026-12-22 09:46:53,648 - error - URL Error https://ythls.armelin.one/channel/UC6Qf8b2jcHHilkcr2wpQ9jA.m3u8: HTTPSConnectionPool(host='ythls.armelin.one', port=443): Max retries exceeded with url: /channel/UC6Qf8b2jcHHilkcr2wpQ9jA.m3u8 (Caused by NameResolutionError("HTTPSConnection(host='ythls.armelin.one', port=443): Failed to resolve 'ythls.armelin.one' ([Errno -5] No address associated with hostname)"))
+2026-12-22 09:46:53,865 - debug - URL Streams https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8: <Response [200]>
+2026-12-22 09:46:55,642 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
+2026-12-22 09:46:55,990 - debug - URL Streams https://www.twitch.tv/telefe: {}
+2026-12-22 09:47:26,206 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x7f3a93418b90>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
+2026-12-22 09:47:26,847 - debug - URL Streams https://www.youtube.com/@A24com/live: {}
+2026-12-22 09:47:26,969 - debug - URL Streams https://raw.githubusercontent.com/MachineSystems/archived_m3u8/main/america_hls.m3u8: <Response [200]>
+2026-12-22 09:47:27,594 - debug - URL Streams https://livetrx01.vodgc.net/live-01-07-ciudad.vodgc.net/tracks-v3a1/mono.m3u8: <Response [200]>
